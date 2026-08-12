@@ -3,7 +3,7 @@
 I am a Software Engineering student passionate about human-centric AI and building application systems that understand human interaction.
 
 ###  Technical Stack
-- **Languages:** Java, Dart, JavaScript
+- **Languages:** Typscript, JavaScript
 - **Frameworks & Tools:** Flutter, React, Vite, Git
 
 ###  Current Projects & Focus
