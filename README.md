@@ -4,7 +4,7 @@ I am a Software Engineering student passionate about human-centric AI and buildi
 
 ###  Technical Stack
 - **Languages:** Typscript, JavaScript
-- **Frameworks & Tools:** Flutter, React, Vite, Git
+- **Frameworks & Tools:** React, Vite, Git
 
 ###  Current Projects & Focus
 - **Perfume Shop:** A cross-platform mobile application built using Flutter.
