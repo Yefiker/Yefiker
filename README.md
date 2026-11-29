@@ -1,12 +1,64 @@
-# Hi there, I'm Yefiker 
+# Hi there, I'm Yefiker! 
 
-I am a Software Engineering student passionate about human-centric AI and building application systems that understand human interaction.
+### Software Engineering Student | Backend Developer | AI Enthusiast
 
-###  Technical Stack
-- **Languages:** Typscript, JavaScript
-- **Frameworks & Tools:** React, Vite, Git
+I'm a Software Engineering student passionate about building practical, secure, and intelligent application systems.
 
-###  Current Projects & Focus
-- **Perfume Shop:** A cross-platform mobile application built using Flutter.
-- **Expese-Tracker:** A simple app that tracks users expense and income built using html, css(Tailwind.css) and Javascript. 
-- **NeetCode Practice:** Actively solving data structures and algorithmic problems to prepare for upcoming internships and upwork.
+My interests lie at the intersection of **Backend Engineering, Artificial Intelligence, and Cybersecurity**. I enjoy turning ideas into functional applications while continuously improving my understanding of software architecture, system design, and problem-solving.
+
+### Technical Stack
+
+**Languages**
+- JavaScript
+- TypeScript
+- Python
+- Java (Fundamentals)
+
+**Frontend**
+- React
+- HTML5 & CSS3
+- Tailwind CSS
+- Flutter
+
+**Backend & Databases**
+- Node.js
+- Express.js
+- MongoDB
+- PostgreSQL
+
+**Tools & Technologies**
+- Git & GitHub
+- Vite
+- REST APIs
+- JWT Authentication
+- Redis
+
+### Featured Projects
+
+- **CipherPulse:** An AI-powered security operations platform combining backend engineering, security analysis, and AI integration.
+- **LogiTracker:** A business management application designed to help small businesses manage inventory, sales, customers, and debts.
+- **Next project:** A secure delegated-authority platform designed to help individuals manage responsibilities and assets remotely.
+
+### Currently Learning & Exploring
+
+- Advanced Python and backend development.
+- Machine Learning and AI engineering.
+- Secure API development and authentication.
+- Data Structures & Algorithms.
+- Software architecture and system design.
+
+### Current Focus
+
+- Building practical backend-focused projects.
+- Strengthening my problem-solving skills through NeetCode.
+- Exploring the intersection of AI and secure software engineering.
+- Preparing for internship opportunities and real-world software development.
+
+### Let's Connect
+
+- GitHub: Explore my repositories and projects.
+- LinkedIn: Connect with me professionally.
+
+---
+
+*"Build with purpose. Engineer with security in mind. Keep learning."*
