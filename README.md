@@ -12,13 +12,11 @@ My interests lie at the intersection of **Backend Engineering, Artificial Intell
 - JavaScript
 - TypeScript
 - Python
-- Java (Fundamentals)
 
 **Frontend**
 - React
 - HTML5 & CSS3
 - Tailwind CSS
-- Flutter
 
 **Backend & Databases**
 - Node.js
